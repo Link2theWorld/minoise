@@ -28,3 +28,9 @@ ZIP 전체를 압축 해제하고 `install.bat`을 실행한 뒤 호스트에서
 Free for personal, educational and academic research use. Commercial use is not permitted. See [EULA.txt](EULA.txt).
 
 This repository hosts releases only.
+
+## 联系 · Contact
+
+问题和建议请提 [Issue](https://github.com/Link2theWorld/minoise/issues)，也欢迎 Pull Request；其他事情请发邮件到 [i@fand.dev](mailto:i@fand.dev)。
+
+Questions and suggestions: open an [issue](https://github.com/Link2theWorld/minoise/issues); pull requests are welcome. Anything else: [i@fand.dev](mailto:i@fand.dev).
